@@ -16,7 +16,7 @@ Colección personal de utilidades, perfiles de **PowerShell**, configuración de
 
 1. Clona este repositorio en tu carpeta de proyectos:
    ```powershell
-   git clone https://github.com
+   git clone https://github.com/RobValdes-Tech/dev-env-toolkit
    cd dev-env-toolkit
    ```
 2. Abre **PowerShell como Administrador** (recomendado para aplicar también las exclusiones de Windows Defender) y ejecuta el instalador:
@@ -71,9 +71,3 @@ Colección personal de utilidades, perfiles de **PowerShell**, configuración de
 ## 🛡️ Exclusiones de Seguridad (Windows Defender)
 Al ejecutar `instalar-entorno.ps1` como Administrador, se excluyen automáticamente del escaneo en tiempo real (`MsMpEng`) las rutas críticas de compilación (`Proyectos`, `.m2`, `.gradle`, `.quarkus`) y el proceso `java.exe` para maximizar la velocidad de arranque y compilación en **Quarkus** y **Maven**.
 
-# Inicializar Git y preparar commit
-git init
-git add .
-git commit -m "feat: agregar toolkit completo de monitoreo PowerShell, wslconfig, instalador y README"
-git branch -M main
-'@
